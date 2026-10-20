@@ -12,6 +12,8 @@ The project demonstrates evidence modelling, freshness policies, time-zone-aware
 
 I independently researched, planned, and completed travel in roughly fifteen European countries outside the UK during a university exchange. The recurring workflow was to find official and local sources, compare multilingual evidence, preserve provenance, translate constraints into Japanese action steps, and keep alternatives for uncertain legs.
 
+For the Nordic leg I ran that workflow with an AI agent (Claude Code) as the planning workspace. It searched official sites and local blogs regardless of language, read booking pages and booking documents saved as PDFs, and cross-checked them. Reservations, budget, and expenses were kept in CSV so totals were calculated, not estimated. Travel times and the daily schedule were managed with the Google Maps API and Google Calendar connected through MCP. Prices and availability were always confirmed on the official site before booking. This repository turns the checks I kept repeating in that workflow into rules.
+
 This software was built **after** that travel. It did not power the historical trips. The committed demonstration is entirely synthetic and does not reproduce, redact, or encode a real itinerary.
 
 ## Run the demo
